@@ -1,4 +1,4 @@
-EasyBudget POC
+## EasyBudget POC
 
 1. There are 3 fake accounts and users for Bank Hapoalim and Amex available. All required user and account fake details are located under the Models\Credentials\Data\UserProfileMock.json. Make sure that all json files are located also under your run folder (these files will not be copied automatically). 
 2. In order to switch between real data providers to mock providers - modify the CreateVendorProvider factory method in ProvidersFactory class.
